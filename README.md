@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Team 1 (Nhóm 1 — hiện có 1 thành viên do bài lab thông báo muộn, chưa kịp ghép đủ 3–5 người) |
+| Dự án và việc AI hỗ trợ | **ReCare AI** — Trợ lý AI hỗ trợ bệnh nhân đăng ký tái khám (nhắc lịch từ toa/lịch hẹn cũ, thu thập triệu chứng cơ bản không chẩn đoán, gợi ý khung giờ và chuyển lễ tân xác nhận). |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng trực tiếp: Bệnh nhân/người nhà đăng ký tái khám và nhân viên lễ tân xác nhận lịch. Người có quyền quyết định: Giám đốc phòng khám / Ban lãnh đạo cơ sở y tế. |
+| Giai đoạn hiện tại | Ý tưởng (Idea stage — chưa có dữ liệu đo trên bệnh nhân thật; mọi thông số đều ghi rõ là giả định và kèm kế hoạch xác minh). |
+| Vấn đề cần xử lý tiếp | Xin phê duyệt phạm vi thử nghiệm nhỏ (pilot 4 tuần tại 1 chuyên khoa Nội tổng quát), thẩm định an toàn y khoa/bảo mật dữ liệu và bổ sung nhân sự Kỹ sư AI để dựng prototype. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
@@ -64,10 +64,10 @@ Trưởng nhóm đặt tên fork theo mẫu `K5-<Level/Lop>-Track1-DAY25-<TenNho
 
 ## Trước khi gửi
 
-- [ ] Bài 1 có bốn ô ma trận và chiến lược với hành động cụ thể.
-- [ ] Bài 2 có mối lo, pitch vừa giới hạn, phản biện và hai dòng RACI bắt buộc.
-- [ ] Bài 3 có sơ đồ, khoảng trống vai trò và thứ tự ba vị trí.
-- [ ] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
-- [ ] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
-- [ ] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
+- [x] Bài 1 có bốn ô ma trận và chiến lược với hành động cụ thể.
+- [x] Bài 2 có mối lo, pitch vừa giới hạn, phản biện và hai dòng RACI bắt buộc.
+- [x] Bài 3 có sơ đồ, khoảng trống vai trò và thứ tự ba vị trí.
+- [x] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
+- [x] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
+- [x] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
 - [ ] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS trước hạn.
